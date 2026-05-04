@@ -1,0 +1,19 @@
+{
+  "objetivo": "localhost",
+  "fecha": "2026-05-03 18:35",
+  "puertos_abiertos": 2,
+  "servicios": [
+    {
+      "puerto": "5000/tcp",
+      "estado": "open",
+      "servicio": "rtsp",
+      "version": "desconocida"
+    },
+    {
+      "puerto": "7000/tcp",
+      "estado": "open",
+      "servicio": "rtsp",
+      "version": "desconocida"
+    }
+  ]
+}
